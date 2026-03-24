@@ -1,0 +1,48 @@
+{
+  "name": "xfc-ppt",
+  "version": "1.0.0",
+  "description": "AI 智能生成专业 PPT，支持多种布局、图标、SmartArt、大模型生图",
+  "author": "QClaw",
+  "BananaSlides": {
+    "path": "./banana-slides-main",
+    "entry": "index.js"
+  },
+  "API": {
+    "SiliconFlow": {
+      "enabled": true,
+      "apiKey": "sk-ebbchbfhwzbyybtajbwktwpgvbclsmmoviqmbypszeiouqze",
+      "endpoint": "https://api.siliconflow.cn/v1/images/generations",
+      "model": "Kwai-Kolors/Kolors",
+      "imageSize": "1024x1024",
+      "rateLimit": {
+        "maxRequestsPerMinute": 10,
+        "retryDelay": 2000
+      }
+    },
+    "AliBailian": {
+      "enabled": true,
+      "apiKey": "sk-355a9ca5e8674a9a8783921ef85dc643",
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "model": "qwen-max",
+      "maxTokens": 2000
+    }
+  },
+  "Output": {
+    "path": "./output",
+    "defaultFilename": "generated_ppt.pptx"
+  },
+  "Theme": {
+    "primary": "005293",
+    "secondary": "0078D4",
+    "accent": "4472C4",
+    "dark": "1E3A5F",
+    "text": "2C3E50",
+    "white": "FFFFFF",
+    "background": "F5F8FC"
+  },
+  "SlideLayout": {
+    "width": 10,
+    "height": 5.625,
+    "margin": 0.5
+  }
+}
